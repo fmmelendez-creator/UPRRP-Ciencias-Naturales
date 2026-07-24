@@ -1,0 +1,32 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_D63FF5AE_C2A8_8273_41D0_739EBC3DCF97.label = 1_fachada
+panorama_D13F5FAA_C2A8_9E73_41E3_25979F21FF37.label = 2_entrada
+panorama_D13D77CC_C2A8_8E37_41DF_1A7F3D9342E4.label = 3_vestíbulo y recepción
+panorama_D135C21D_C2A8_8651_41C0_7188F0812EA9.label = 4_salón usos múltiples
+panorama_D1351AA6_C2A8_8673_41D2_51400F612632.label = 5_colección de referencia
+panorama_D135D354_C2A8_86D7_41CE_FC7A2BEC23C3.label = 6_salones grupales
+panorama_D135CB22_C2A8_8673_41D6_E175528C8D07.label = 7_colección de referencia_2
+panorama_D135F3AB_C2A8_8671_41B9_270D8A703A5D.label = 8_computadoras
+
+## Skin
+
+### Image
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_en.jpg
+
+### Label
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83.text = Biblioteca Nestor M. Rodriguez Rivera
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8.text = Universitaria, San Juan 
+
+### Multiline Text
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Biblioteca Ciencias Naturales, UPRRP
